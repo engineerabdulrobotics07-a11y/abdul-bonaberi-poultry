@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Abdul Bonaberi Poultry Farming</title>
+
+    <meta name="description"
+          content="Abdul Bonaberi Poultry Farming - Poultry products, fresh eggs and poultry services in Cameroon.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            ABDUL <span>BONABERI</span>
+            <small>POULTRY FARMING</small>
+        </a>
+
+        <button id="menuToggle" class="menu-toggle"
+                aria-label="Toggle menu" aria-expanded="false">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#order">Order</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME -->
+<main>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">WELCOME TO OUR FARM</p>
+
+        <h1>Fresh Poultry Products. Quality You Can Trust.</h1>
+
+        <p>
+            Welcome to Abdul Bonaberi Poultry Farming.
+            We are committed to providing quality poultry products
+            and reliable farming services.
+        </p>
+
+        <a href="#products" class="btn">Explore Products</a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <div class="section-heading">
+        <p class="eyebrow">WHO WE ARE</p>
+        <h2>About Our Poultry Farm</h2>
+    </div>
+
+    <div class="about-grid">
+        <div>
+            <h3>Welcome to Abdul Bonaberi Poultry Farming</h3>
+
+            <p>
+                We are a poultry farming business dedicated to
+                supplying quality poultry products and supporting
+                customers with poultry-related services.
+            </p>
+
+            <p>
+                Our aim is to promote quality poultry production,
+                customer satisfaction and sustainable farming.
+            </p>
+
+            <a href="#services" class="btn">Our Services</a>
+        </div>
+
+        <div class="mission-box">
+            <h3>Our Mission</h3>
+            <p>
+                To provide quality poultry products, excellent
+                customer service and dependable farming solutions.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section products-section" id="products">
+    <div class="section-heading">
+        <p class="eyebrow">WHAT WE SELL</p>
+        <h2>Our Poultry Products</h2>
+        <p>Explore our products and add your selections to your cart.</p>
+    </div>
+
+    <div class="product-grid">
+
+        <article class="product-card">
+            <div class="product-picture">🐔</div>
+            <h3>Broiler Chickens</h3>
+            <p>Quality broiler chickens for meat production.</p>
+            <strong class="price">Price: Contact us</strong>
+            <button class="btn add-cart"
+                    data-product="Broiler Chickens">
+                Add to Cart
+            </button>
+        </article>
+
+        <article class="product-card">
+            <div class="product-picture">🐣</div>
+            <h3>Day-Old Chicks</h3>
+            <p>Day-old chicks for poultry farming.</p>
+            <strong class="price">Price: Contact us</strong>
+            <button class="btn add-cart"
+                    data-product="Day-Old Chicks">
+                Add to Cart
+            </button>
+        </article>
+
+        <article class="product-card">
+            <div class="product-picture">🥚</div>
+            <h3>Fresh Eggs</h3>
+            <p>Fresh poultry eggs for customers and retailers.</p>
+            <strong class="price">Price: Contact us</strong>
+            <button class="btn add-cart"
+                    data-product="Fresh Eggs">
+                Add to Cart
+            </button>
+        </article>
+
+        <article class="product-card">
+            <div class="product-picture">🐓</div>
+            <h3>Layers</h3>
+            <p>Layer birds for egg production.</p>
+            <strong class="price">Price: Contact us</strong>
+            <button class="btn add-cart"
+                    data-product="Layer Birds">
+                Add to Cart
+            </button>
+        </article>
+
+        <article class="product-card">
+            <div class="product-picture">🌾</div>
+            <h3>Poultry Feed</h3>
+            <p>Feed products for poultry production.</p>
+            <strong class="price">Price: Contact us</strong>
+            <button class="btn add-cart"
+                    data-product="Poultry Feed">
+                Add to Cart
+            </button>
+        </article>
+
+        <article class="product-card">
+            <div class="product-picture">🐥</div>
+            <h3>Point-of-Lay Birds</h3>
+            <p>Young female birds approaching egg production.</p>
+            <strong class="price">Price: Contact us</strong>
+            <button class="btn add-cart"
+                    data-product="Point-of-Lay Birds">
+                Add to Cart
+            </button>
+        </article>
+
+    </div>
+</section>
+
+<!-- SHOPPING CART -->
+<section class="section cart-section" id="cart">
+    <div class="section-heading">
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h2>Shopping Cart</h2>
+    </div>
+
+    <div class="cart-box">
+        <div id="cartItems">
+            <p>Your cart is currently empty.</p>
+        </div>
+
+        <h3 id="cartCount">Items: 0</h3>
+
+        <button class="btn" id="checkoutButton">
+            Proceed to Order
+        </button>
+
+        <button class="clear-btn" id="clearCart">
+            Clear Cart
+        </button>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services-section" id="services">
+    <div class="section-heading">
+        <p class="eyebrow">WHAT WE DO</p>
+        <h2>Our Farming Services</h2>
+    </div>
+
+    <div class="service-grid">
+
+        <article class="service-card">
+            <span>🐔</span>
+            <h3>Poultry Production</h3>
+            <p>Poultry production and bird management.</p>
+        </article>
+
+        <article class="service-card">
+            <span>🌱</span>
+            <h3>Poultry Farming Advice</h3>
+            <p>Guidance for people interested in poultry farming.</p>
+        </article>
+
+        <article class="service-card">
+            <span>🚚</span>
+            <h3>Product Supply</h3>
+            <p>Enquire about poultry product supply and delivery.</p>
+        </article>
+
+    </div>
+
+    <div class="service-request">
+        <h3>Request a Farming Service</h3>
+
+        <form id="serviceForm">
+            <input id="serviceName" type="text"
+                   placeholder="Your name" required>
+
+            <select id="serviceType" required>
+                <option value="">Choose a service</option>
+                <option>Poultry farming advice</option>
+                <option>Bulk poultry supply</option>
+                <option>Bird management enquiry</option>
+                <option>Delivery enquiry</option>
+                <option>Other</option>
+            </select>
+
+            <textarea id="serviceDetails"
+                      placeholder="Describe what you need"
+                      required></textarea>
+
+            <button class="btn" type="submit">
+                Send Service Request
+            </button>
+        </form>
+    </div>
+</section>
+
+<!-- ORDER FORM -->
+<section class="section order-section" id="order">
+    <div class="section-heading">
+        <p class="eyebrow">PLACE AN ORDER</p>
+        <h2>Order From Our Farm</h2>
+        <p>Provide your details and submit your order through WhatsApp.</p>
+    </div>
+
+    <form id="orderForm" class="main-form">
+
+        <input type="text" id="buyerName"
+               placeholder="Full name" required>
+
+        <input type="tel" id="buyerPhone"
+               placeholder="Your phone number" required>
+
+        <input type="text" id="buyerLocation"
+               placeholder="Your location / delivery address" required>
+
+        <label for="deliveryMethod">Order method</label>
+
+        <select id="deliveryMethod" required>
+            <option value="">Choose order method</option>
+            <option>Farm pickup</option>
+            <option>Delivery enquiry</option>
+        </select>
+
+        <textarea id="buyerNotes"
+                  placeholder="Additional instructions (optional)"></textarea>
+
+        <button type="submit" class="btn">
+            Submit Order on WhatsApp
+        </button>
+    </form>
+
+    <p class="notice">
+        Final prices, availability, delivery fees and payment
+        arrangements will be confirmed by the farm.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+    <div class="section-heading">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Contact Our Farm</h2>
+        <p>We would be happy to hear from you.</p>
+    </div>
+
+    <div class="contact-details">
+        <p><strong>Business:</strong> Abdul Bonaberi Poultry Farming</p>
+        <p><strong>Location:</strong> Bonaberi, Douala, Cameroon</p>
+        <p><strong>Phone:</strong> Add your business phone number</p>
+        <p><strong>WhatsApp:</strong> Contact us for enquiries and orders.</p>
+    </div>
+
+    <form id="contactForm" class="main-form">
+        <input type="text" id="contactName"
+               placeholder="Your name" required>
+
+        <input type="email" id="contactEmail"
+               placeholder="Your email address" required>
+
+        <textarea id="contactMessage"
+                  placeholder="Your message" required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+    </form>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <h2>ABDUL BONABERI <span>POULTRY FARMING</span></h2>
+
+    <p>Quality Poultry. Fresh Eggs. Healthy Living.</p>
+
+    <p>Bonaberi, Douala, Cameroon</p>
+
+    <p>© <span id="year"></span> Abdul Bonaberi Poultry Farming.</p>
+</footer>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a href="#" id="whatsappFloat"
+   class="whatsapp-float" aria-label="Contact us on WhatsApp">
+    WhatsApp
+</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
